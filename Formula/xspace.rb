@@ -6,8 +6,8 @@
 class Xspace < Formula
   desc "Terminal workspace for microstock contributors"
   homepage "https://github.com/Opustock/XSpace"
-  url "https://github.com/Opustock/XSpace/releases/download/v0.1.0/xspace-0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "056e25b1c402cd9ed77fb28fe178a4f932393030a531f26f595838467e9d12e1"
+  url "https://github.com/Opustock/XSpace/releases/download/v0.1.1/xspace-0.1.1-aarch64-apple-darwin.tar.gz"
+  sha256 "63f7e8378aa43780b8c2d919a0e92fbb30e8fc14ec9b844f6933d901cd0d7eb8"
   license "GPL-3.0-only"
 
   on_macos do
@@ -16,13 +16,13 @@ class Xspace < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Opustock/XSpace/releases/download/v0.1.0/xspace-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c9a1254f35c97d4cefbf6c5fbcbc51af252487e10905bb79b1aeae9c081a108d"
+      url "https://github.com/Opustock/XSpace/releases/download/v0.1.1/xspace-0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "672eaf66aa23c69dd2ce75c55a4e755a69f9a5c0035e486a359f402d7241054b"
     end
 
     on_intel do
-      url "https://github.com/Opustock/XSpace/releases/download/v0.1.0/xspace-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8ec091d491cd4a6b3fe4fc3beb5d5a0e1b34be45a67cc9ff69d2379557d159ff"
+      url "https://github.com/Opustock/XSpace/releases/download/v0.1.1/xspace-0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c23db210aaf62149a114aa72e87aa54982ba36d6a0fbb66692d1a01769c880ab"
     end
   end
 
